@@ -1,0 +1,20 @@
+{
+  "name": "evrit-deobfuscator",
+  "version": "1.0.0",
+  "description": "Automated deobfuscation for E-Vrit",
+  "main": "deobfuscate_evrit.js",
+  "scripts": {
+    "start": "node deobfuscate_evrit.js ./site_source/main.v2.webcrack.js"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.26.0",
+    "@babel/parser": "^7.26.0",
+    "@babel/traverse": "^7.26.0",
+    "@babel/types": "^7.26.0",
+    "adm-zip": "^0.5.16",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7"
+  }
+}
