@@ -11,6 +11,7 @@
     "@babel/parser": "^7.26.0",
     "@babel/traverse": "^7.26.0",
     "@babel/types": "^7.26.0",
+    "@modelcontextprotocol/server-memory": "^2025.11.25",
     "adm-zip": "^0.5.16",
     "dotenv": "^17.2.3"
   },
